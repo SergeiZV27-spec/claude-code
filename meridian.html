@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Meridian Colony Ship</title>
-<meta name="description" content="Interactive 3D model of the Meridian generation ship from “What if WE Were The Aliens?”, from the lunar yard to orbit around Nerys.">
+<meta name="description" content="Interactive 3D model of the Meridian generation ship from Jacopist’s “What if WE Were The Aliens?”, from the lunar yard to orbit around Neris.">
 <meta property="og:title" content="Meridian Colony Ship">
-<meta property="og:description" content="Interactive 3D model of the Meridian generation ship from “What if WE Were The Aliens?”, from the lunar yard to orbit around Nerys.">
+<meta property="og:description" content="Interactive 3D model of the Meridian generation ship from Jacopist’s “What if WE Were The Aliens?”, from the lunar yard to orbit around Neris.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#04060a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%2304060a%22/%3E%3Crect%20x%3D%228%22%20y%3D%2230%22%20width%3D%2248%22%20height%3D%224%22%20fill%3D%22%238f98a8%22/%3E%3Crect%20x%3D%2234%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2224%22%20rx%3D%222%22%20fill%3D%22%23c9a75f%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2232%22%20r%3D%225%22%20fill%3D%22%2393cbff%22/%3E%3Cpath%20d%3D%22M50%2022%20l8%2010%20-8%2010z%22%20fill%3D%22%23ff6a2b%22/%3E%3C/svg%3E">
@@ -152,7 +152,7 @@ h1{margin:0;font:600 clamp(36px,5.4vw,68px)/1 var(--f-display);letter-spacing:.2
 
 </head>
 <body>
-<div id="stage" role="img" aria-label="Interactive 3D model of the Meridian generation ship across seven mission stages. Drag to orbit, scroll or pinch to zoom, hover parts for details."></div>
+<div id="stage" role="img" aria-label="Interactive 3D model of the Meridian generation ship across ten mission stages. Drag to orbit, scroll or pinch to zoom, hover parts for details."></div>
 <div id="tags" hidden></div>
 <div id="fade" aria-hidden="true"></div>
 <div id="tip" role="tooltip" hidden><b></b><span></span></div>
@@ -186,14 +186,17 @@ h1{margin:0;font:600 clamp(36px,5.4vw,68px)/1 var(--f-display);letter-spacing:.2
         <dt>Decks below</dt><dd>5, about 2.1 km&sup2;</dd>
         <dt>Floor per person</dt><dd>&asymp; 125 m&sup2;</dd>
       </dl>
-      <p class="txt">Three valleys run the length of the cylinder, each with a river and park between two towns and terraced farms at both ends. A sun tube on the axis follows a 24-hour day. Elevators in the end walls climb to the weightless hub where shuttles dock. Hover the interior to explore it.</p>
+      <p class="txt">The second film shows the habitat as stacked decks: homes around tree-lined courtyards, shared halls, farms, and storage with workshops. This model puts those decks under an imagined parkland of three valleys, each with a river and park between two towns. A sun tube on the axis keeps the ship’s 24-hour day and seven-day week. Elevators in the end walls climb to the weightless hub where shuttles dock. Hover the interior to explore it.</p>
     </section>
   </header>
 
   <details class="specs" id="specs" open>
     <summary>Ship particulars</summary>
-    <h2 class="film">From the film</h2>
+    <h2 class="film">From the films</h2>
     <dl>
+      <dt>Planet found</dt><dd>2612</dd>
+      <dt>Earth then</dt><dd>21 billion people</dd>
+      <dt>Scouts</dt><dd>Laser-sail camera probes</dd>
       <dt>Aboard</dt><dd>20,000 settlers &amp; crew</dd>
       <dt>Built</dt><dd>Lunar orbit, ~12 yrs</dd>
       <dt>Fuelled</dt><dd>Jupiter depot, 5 yrs</dd>
@@ -202,7 +205,8 @@ h1{margin:0;font:600 clamp(36px,5.4vw,68px)/1 var(--f-display);letter-spacing:.2
       <dt>Departure burn</dt><dd>16 days at 1 g</dd>
       <dt>Cruise</dt><dd>14,000 km/s (4.7% c)</dd>
       <dt>Voyage</dt><dd>2700 to 2795</dd>
-      <dt>Destination</dt><dd>Nerys, Alpha Cen B</dd>
+      <dt>Calendar</dt><dd>7-day week, 24-hour day</dd>
+      <dt>Destination</dt><dd>Neris, Alpha Cen B</dd>
     </dl>
     <hr>
     <h2>This model, estimated</h2>
@@ -236,14 +240,14 @@ h1{margin:0;font:600 clamp(36px,5.4vw,68px)/1 var(--f-display);letter-spacing:.2
       <div class="seg"><button type="button" id="playBtn" aria-pressed="false"><span class="ic" aria-hidden="true"></span><span id="playLbl">Play mission</span></button></div>
       <div class="tl" role="group" aria-label="Mission stage">
         <button type="button" data-step="0" aria-pressed="true"><span class="n">1</span>Lunar yard</button>
-        <button type="button" data-step="1" aria-pressed="false"><span class="n">2</span>Earth terminal</button>
-        <button type="button" data-step="2" aria-pressed="false"><span class="n">3</span>Tow</button>
-        <button type="button" data-step="3" aria-pressed="false"><span class="n">4</span>Jupiter depot</button>
+        <button type="button" data-step="1" aria-pressed="false"><span class="n">2</span>Tow</button>
+        <button type="button" data-step="2" aria-pressed="false"><span class="n">3</span>Jupiter depot</button>
+        <button type="button" data-step="3" aria-pressed="false"><span class="n">4</span>Boarding</button>
         <button type="button" data-step="4" aria-pressed="false"><span class="n">5</span>Departure</button>
         <button type="button" data-step="5" aria-pressed="false"><span class="n">6</span>Cruise</button>
         <button type="button" data-step="6" aria-pressed="false"><span class="n">7</span>Turnover</button>
         <button type="button" data-step="7" aria-pressed="false"><span class="n">8</span>Arrival burn</button>
-        <button type="button" data-step="8" aria-pressed="false"><span class="n">9</span>Nerys orbit</button>
+        <button type="button" data-step="8" aria-pressed="false"><span class="n">9</span>Neris orbit</button>
         <button type="button" data-step="9" aria-pressed="false"><span class="n">10</span>Landing</button>
       </div>
     </div>
@@ -265,7 +269,7 @@ h1{margin:0;font:600 clamp(36px,5.4vw,68px)/1 var(--f-display);letter-spacing:.2
       </div>
     </div>
     <span class="hint">Hover anything for its name &middot; drag to orbit &middot; scroll to zoom &middot; &larr; &rarr; step through the mission &middot; space plays the film</span>
-    <p class="credit">Modelled on the Meridian in <a href="https://www.youtube.com/watch?v=pUZw6AYBNcE" target="_blank" rel="noopener">&ldquo;What if WE Were The Aliens?&rdquo;</a> by Jacopist. Proportions are estimated; gold-labelled systems, the stations, the habitat interior and the landing are imagined additions.</p>
+    <p class="credit">Modelled on the Meridian in <a href="https://www.youtube.com/watch?v=pUZw6AYBNcE" target="_blank" rel="noopener">&ldquo;What if WE Were The Aliens?&rdquo;</a> and <a href="https://www.youtube.com/watch?v=o_Hf1kVo23c" target="_blank" rel="noopener">&ldquo;What If YOU Were Born on a Generation Ship&rdquo;</a> by Jacopist. Proportions are estimated; gold-labelled systems, the stations, the habitat parkland and the landing are imagined additions.</p>
   </div>
 </div>
 
@@ -2985,7 +2989,7 @@ function makeEarthTex() {
   }
   return { day: dataTex(day, W, H, true), night: dataTex(night, W, H, true) };
 }
-function makeNerysTex() {
+function makeNerisTex() {
   const W = 1536, H = 768, nz = makeNoise(123), noise = nz.noise, fbm = nz.fbm;
   const day = new Uint8Array(W * H * 4), night = new Uint8Array(W * H * 4);
   for (let y = 0; y < H; y++) {
@@ -3301,7 +3305,7 @@ const cutGroup = new T.Group(); cutGroup.visible = false; drum.add(cutGroup);
     const phi = PHI_CUT + s * CUT_HW;
     const g = new T.PlaneGeometry(2.0, 32); g.rotateX(Math.PI / 2);
     const m = add(cutGroup, g, M.section, Math.cos(phi) * 21.5, Math.sin(phi) * 21.5, 0); m.rotation.z = phi;
-    tipOf(m, 'Habitat decks', 'Five decks under the parkland: homes, schools, workshops, hydroponic farms and water-shield tanks.');
+    tipOf(m, 'Habitat decks', 'Five decks under the parkland, with the deck types the second film shows: homes, shared halls, farms, and storage with workshops.');
   });
 })();
 [-16, 0, 16].forEach(z => add(drum, new T.TorusGeometry(R_HAB + 0.12, 0.6, 12, 200), M.plate, 0, 0, z));
@@ -3660,7 +3664,7 @@ const HR_Z = -30;
 })();
 
 const landerGroup = new T.Group(); extras.add(landerGroup);
-tipOf(landerGroup, 'Lander', 'One of eight heat-shielded craft for carrying settlers down to Nerys in waves.');
+tipOf(landerGroup, 'Lander', 'One of eight heat-shielded craft for carrying settlers down to Neris in waves.');
 (function landers() {
   const shG = Z(new T.LatheGeometry([V2(0, 0), V2(0.9, 0.06), V2(1.45, 0.2), V2(1.8, 0.42), V2(1.86, 0.58)], 48));
   const bodyG = Z(new T.LatheGeometry([V2(1.86, 0.58), V2(1.72, 0.72), V2(1.5, 2.3), V2(1.18, 4.1), V2(0.82, 5.5), V2(0.45, 6.45), V2(0.12, 6.85), V2(0, 6.9)], 48));
@@ -3821,7 +3825,7 @@ const TZ = 62.25, termStruts = [];
 const termRing = new T.Group(); termRing.position.set(-54, 0, TZ); terminal.add(termRing);
 (function () {
   const core = add(terminal, new T.CylinderGeometry(3, 3, 26, 32).rotateZ(Math.PI / 2), M.plate, -54, 0, TZ);
-  tipOf(core, 'Earth orbital terminal', 'Passenger port in high Earth orbit: customs, lounges and shuttle docks.');
+  tipOf(core, 'Passenger terminal', 'Imagined port in high Jupiter orbit where shuttles from Earth dock: customs, lounges and boarding gates.');
   tipOf(add(termRing, new T.TorusGeometry(15, 2.0, 16, 160).rotateY(Math.PI / 2), M.ringHull), 'Spin-gravity lounge ring', 'Departure lounges kept at Earth gravity while settlers wait to board.');
   for (let k = 0; k < 6; k++) { const a = k / 6 * Math.PI * 2; beam(termRing, V(0, Math.cos(a) * 3.1, Math.sin(a) * 3.1), V(0, Math.cos(a) * 13.2, Math.sin(a) * 13.2), 0.45, M.white); }
   [-1, 1].forEach(s => add(terminal, Z(new T.CylinderGeometry(2.4, 2.4, 10, 32)), M.cmd, -46, s * 4.6, TZ));
@@ -3845,7 +3849,7 @@ const shuttles = [];
   const ports = [V(0, 3.4, 0), V(0, -3.4, 0), V(0, 0, 3.4), V(0, 0, -3.4), V(-3, 0, 0)];
   for (let i = 0; i < 5; i++) {
     const g = buildShuttle(terminal);
-    tipOf(g, 'Passenger shuttle', 'Carries about 300 settlers at a time up from Earth’s surface.');
+    tipOf(g, 'Passenger shuttle', 'Carries about 300 settlers at a time out from Earth to the Meridian.');
     shuttles.push({ g, dock: V(-75, 0, TZ).add(ports[i]), off: i / 5, start: V(-140 - i * 12, -250 + i * 6, -190 + i * 25), ctrl: V(-215, -50, 30 + i * 8) });
   }
 })();
@@ -3936,7 +3940,7 @@ for (let k = 0; k < 4; k++) {
 
 /* ================= cruise: the coastal probe overtakes the ship ================= */
 const probe = new T.Group(); probe.visible = false; scene.add(probe);
-tipOf(probe, 'Coastal probe', 'A laser-sail camera probe launched 30 years after the Meridian at twice its speed. It overtakes the ship to photograph Nerys first.');
+tipOf(probe, 'Coastal probe', 'A laser-sail camera probe launched 30 years after the Meridian at twice its speed. It overtakes the ship to photograph Neris first.');
 add(probe, new T.CircleGeometry(14, 64), new T.MeshStandardMaterial({ color: 0xe6ecf2, metalness: 0.95, roughness: 0.12, side: T.DoubleSide })).castShadow = false;
 add(probe, new T.TorusGeometry(14, 0.12, 6, 96), M.steel);
 for (let k = 0; k < 4; k++) beam(probe, polar(13.8, k * Math.PI / 2 + Math.PI / 4, 0), V(0, 0, 11), 0.04, M.steel);
@@ -3982,7 +3986,7 @@ const towerTag = V(0, 0, -1880);
   g.setAttribute('color', new T.BufferAttribute(col, 3)); g.computeVertexNormals();
   const ground = new T.Mesh(g, new T.MeshStandardMaterial({ vertexColors: true, roughness: 1, metalness: 0, envMapIntensity: 0.15 }));
   ground.receiveShadow = true; surface.add(ground);
-  tipOf(ground, 'Nerys', 'Forest and grassland under a teal sky. The clearings the probes spotted from space are real, and not natural.');
+  tipOf(ground, 'Neris', 'Forest and grassland under a teal sky. The clearings the probes spotted from space are real, and not natural.');
   const R = rng(404), tm = [];
   for (let k = 0; k < 5200; k++) {
     const a = R() * Math.PI * 2, d = 150 + Math.pow(R(), 0.7) * 1700, x = Math.cos(a) * d, z = Math.sin(a) * d;
@@ -3993,7 +3997,7 @@ const towerTag = V(0, 0, -1880);
   }
   const tg = new T.ConeGeometry(0.55, 1.7, 7); tg.translate(0, 0.85, 0);
   const trees = instanced(tg, new T.MeshStandardMaterial({ color: 0x1f4a3a, roughness: 0.95 }), tm, true);
-  tipOf(trees, 'Nerys forest', 'Tall blue-green trees. On a living world the settlers must learn what is safe to touch and eat.');
+  tipOf(trees, 'Neris forest', 'Tall blue-green trees. On a living world the settlers must learn what is safe to touch and eat.');
   surface.add(trees);
   const tc = cv(64, 256), tx = tc.getContext('2d'); tx.fillStyle = '#000'; tx.fillRect(0, 0, 64, 256);
   for (let y = 6; y < 256; y += 14) { tx.fillStyle = 'rgb(150,255,225)'; tx.fillRect(0, y, 64, 3); }
@@ -4010,7 +4014,7 @@ const towerTag = V(0, 0, -1880);
 })();
 const merSky = spot(scene, V(-2800, 6600, -6200), 0xffffff, 140, 0.95);
 merSky.raycast = T.Sprite.prototype.raycast; merSky.material.fog = false; merSky.visible = false;
-tipOf(merSky, 'Meridian in orbit', 'The ship passes overhead every 90 minutes, a moving star in Nerys’s sky.');
+tipOf(merSky, 'Meridian in orbit', 'The ship passes overhead every 90 minutes, a moving star in Neris’s sky.');
 const landerL = new T.Group(); surface.add(landerL);
 tipOf(landerL, 'Lander', 'Heat shield first through the atmosphere, then engines and legs for a soft touchdown in a clearing.');
 const landLegs = [], landPlumes = [], landDust = [];
@@ -4038,7 +4042,7 @@ const LAND_GROUND = terrainH(0, 0).h;
 const L_P0 = V(900, 650, -1400), L_C = V(300, 260, -500), L_P1 = V(60, 120, -150), L_P2 = V(0, LAND_GROUND + 1.85, 0);
 const L_VEL = V(0, 0, 0), L_DOWN = V(0, -1, 0), L_QE = new T.Quaternion(), L_QI = new T.Quaternion();
 
-/* ================= backdrops: Moon, Earth, Jupiter, Nerys ================= */
+/* ================= backdrops: Moon, Earth, Jupiter, Neris ================= */
 const PLANET_VS = 'varying vec2 vUv; varying vec3 vN; varying vec3 vP; void main(){ vUv=uv; vN=normalize(mat3(modelMatrix)*normal); vec4 wp=modelMatrix*vec4(position,1.0); vP=wp.xyz; gl_Position=projectionMatrix*viewMatrix*wp; }';
 const PLANET_FS = [
   'uniform sampler2D uDay; uniform sampler2D uNight; uniform sampler2D uCloud;',
@@ -4068,7 +4072,7 @@ const BD_DEF = {
   moon: { dir: dirTo(0.35, -0.42, -0.84), dist: 16000, R: 5000, tip: ['The Moon', 'The yard’s low orbit carries it over the near-side settlements every two hours.'] },
   earth: { dir: dirTo(0.4, -0.38, -0.83), dist: 20000, R: 4800, tip: ['Earth', 'Home to more than 21 billion people in the 27th century.'] },
   jupiter: { dir: dirTo(0.43, -0.25, -0.87), dist: 21300, R: 3600, tip: ['Jupiter', 'Tankers skim its atmosphere for the hydrogen and helium that fuel the voyage.'] },
-  nerys: { dir: dirTo(0.35, -0.45, -0.82), dist: 20000, R: 5200, tip: ['Nerys', 'The living world around Alpha Centauri B, already inhabited.'] }
+  nerys: { dir: dirTo(0.35, -0.45, -0.82), dist: 20000, R: 5200, tip: ['Neris', 'The living world around Alpha Centauri B, already inhabited.'] }
 };
 const BD = {};
 function planetShaderMat(tx, cl, atmo, nightCol, nightGain, spec) {
@@ -4105,7 +4109,7 @@ function ensureBD(name) {
     bd.mats.push(mat, te); bd.body = m; bd.spin = 0.0015;
   } else {
     const isE = name === 'earth';
-    const tx = isE ? makeEarthTex() : makeNerysTex(), cl = makeClouds(isE ? 301 : 302, isE ? 0.62 : 0.5);
+    const tx = isE ? makeEarthTex() : makeNerisTex(), cl = makeClouds(isE ? 301 : 302, isE ? 0.62 : 0.5);
     const mat = planetShaderMat(tx, cl, isE ? 0x3f7fd8 : 0x4a9fb0, isE ? 0xffc890 : 0xd2fff0, isE ? 1.6 : 1.5, isE ? 0.5 : 0.3);
     const m = new T.Mesh(new T.SphereGeometry(def.R, 160, 100), mat); m.position.copy(P); seam(m); m.rotation.x = isE ? 0.1 : -0.15; g.add(m);
     const hm = new T.ShaderMaterial({
@@ -4134,44 +4138,44 @@ composer.addPass(new T.ShaderPass(T.GammaCorrectionShader));
 /* ================= mission stages ================= */
 const AHEAD = dirTo(0, 0.07, 1), ASTERN = dirTo(0, 0.07, -1);
 const SOL = { col: 0xfff2e2, sprite: 0xffffff, tip: ['The Sun', 'Our home star.'] };
-const ACB = { col: 0xffdcb8, sprite: 0xffc890, tip: ['Alpha Centauri B', 'Nerys’s star: a little cooler, smaller and more orange than the Sun.'] };
+const ACB = { col: 0xffdcb8, sprite: 0xffc890, tip: ['Alpha Centauri B', 'Neris’s star: a little cooler, smaller and more orange than the Sun.'] };
 const PHASES = [
   { id: 'yard', name: 'Lunar yard', year: '2677–2689', thrust: 0, rpm: 0, bd: 'moon', sun: SUN0, star: SOL, I: 3.1, glare: 3400, sol: null, acen: AHEAD, a: null, bounce: [0xb8b4ac, 0.35], hemi: 0.5, kind: 'dock', ctx: 'Low lunar orbit',
     cam: [[-250, 120, 205], [0, -4, -48]], trip: [0, 'Low lunar orbit, 1.3 light-seconds from Earth'],
-    text: 'About 12 years of work in low lunar orbit. The yard station houses the crews, gantries carry robot arms along the hull, a builder ship eases tanks into empty saddles, and drones weld the open habitat frame.' },
-  { id: 'board', name: 'Earth terminal', year: '2689', thrust: 0, rpm: 2, bd: 'earth', sun: SUN0, star: SOL, I: 3.1, glare: 3400, sol: null, acen: AHEAD, a: null, bounce: [0x7fa6e0, 0.45], hemi: 0.5, kind: 'dock', ctx: 'High Earth orbit, boarding',
-    cam: [[-205, 75, 185], [-28, 0, 25]], trip: [0, 'High Earth orbit'],
-    text: 'Settlers ride shuttles up to an orbital terminal and walk aboard through a 370 m pressurised tube. In the film they board at Jupiter; this stop is added here.' },
+    text: 'About 12 years of work in low lunar orbit. The yard station houses the crews, gantries carry robot arms along the hull, a builder ship eases tanks into empty saddles, and drones weld the open habitat frame. In the film, one of the four engines fails its pressure test and passes after repairs.' },
   { id: 'tow', name: 'Tow to Jupiter', year: '2689–2692', thrust: 0, rpm: 2, bd: null, sun: SUN0, star: SOL, I: 3.1, glare: 2400, sol: null, acen: AHEAD, a: null, bounce: [0, 0], hemi: 0.5, kind: 'dock', ctx: 'Under tow, 3 years to Jupiter',
     cam: [[-230, 90, 300], [0, 0, 120]], trip: [0, 'Crossing the inner Solar System'],
-    text: 'Four lunar tugs haul the Meridian on long tow lines for just over three years to Jupiter, where its fuel is made. Their engines are angled outward so the exhaust misses the ship.' },
+    text: 'As in the film, the Meridian leaves lunar orbit under tow, bound for Jupiter to take on propellant. Four lunar tugs haul it on long tow lines for just over three years, their engines angled outward so the exhaust misses the ship.' },
   { id: 'fuel', name: 'Jupiter depot', year: '2692–2699', thrust: 0, rpm: 2, bd: 'jupiter', sun: SUN0, star: SOL, I: 3.1, glare: 1500, sol: null, acen: AHEAD, a: null, bounce: [0xd99a62, 0.35], hemi: 0.5, kind: 'dock', ctx: 'High Jupiter orbit',
     cam: [[-245, 100, 25], [-26, 0, -112]], trip: [0, 'Jupiter, 5.2 AU from the Sun'],
     text: 'Years at the depot in high Jupiter orbit. Tankers dive into the atmosphere for hydrogen and helium, the refinery separates it, and seven transfer arms fill the tanks.' },
+  { id: 'board', name: 'Boarding', year: '2699–2700', thrust: 0, rpm: 2, bd: 'jupiter', sun: SUN0, star: SOL, I: 3.1, glare: 1500, sol: null, acen: AHEAD, a: null, bounce: [0xd99a62, 0.35], hemi: 0.5, kind: 'dock', ctx: 'High Jupiter orbit, boarding',
+    cam: [[-205, 75, 185], [-28, 0, 25]], trip: [0, 'Jupiter, 5.2 AU from the Sun'],
+    text: 'Thousands say goodbye at Earth’s terminals and ride shuttles out to the fuelled Meridian at Jupiter, as in the film. There is no return trip. Here they walk aboard through a 370 m pressurised tube from an imagined passenger terminal.' },
   { id: 'burn', name: 'Departure burn', year: '2700', thrust: 1, rpm: 0, bd: 'jupiter', sun: SUN0, star: SOL, I: 3.1, glare: 1500, sol: null, acen: AHEAD, a: null, bounce: [0xd99a62, 0.35], hemi: 0.5, kind: 'burn', ctx: '+13,600 km/s over 16 days',
     cam: [[-262, 96, 182], [0, 0, -58]], trip: [0.003, 'Leaving the Solar System'],
-    text: 'All four drives at full thrust for 16 days. People stand on the acceleration decks at 1 g while Jupiter falls behind.' },
+    text: 'All four drives at full thrust for 16 days. The crew confirm Earth gravity aboard as people stand on the acceleration decks at 1 g and Jupiter falls behind. Then the ship switches from propulsion mode to rotation mode.' },
   { id: 'cruise', name: 'Cruise', year: '2700–2795', thrust: 0, rpm: 2, bd: null, sun: SUN0, star: SOL, I: 2.4, glare: 0, sol: ASTERN, acen: AHEAD, a: null, bounce: [0, 0], hemi: 0.5, kind: 'cruise', ctx: 'Coasting at 14,000 km/s',
     cam: [[-60, 25, -330], [0, 0, -60]], trip: [0.48, 'About 2.1 light-years out, 47 years in'],
-    solTip: ['The Sun · Solar System', 'Home, about 2 light-years astern and fading.'], acenTip: ['Alpha Centauri system', 'The destination, about 2.3 light-years ahead. Nerys orbits star B.'],
-    text: 'Drives off for 95 years at 14,000 km/s. The habitat spins for gravity while the momentum wheel turns the other way. Two stars outshine all others: the Sun astern and Alpha Centauri ahead. Hover them, and watch for the coastal probe racing past.' },
+    solTip: ['The Sun · Solar System', 'Home, about 2 light-years astern and fading.'], acenTip: ['Alpha Centauri system', 'The destination, about 2.3 light-years ahead. Neris orbits star B.'],
+    text: 'Drives off for 95 years at 14,000 km/s, the habitat spinning for gravity. Probe pictures keep arriving: Neris has less forest than predicted, then the images show a civilization that never answers. Hover the Sun astern and Alpha Centauri ahead, and watch for the coastal probe racing past.' },
   { id: 'turn', name: 'Turnover', year: '2795', thrust: 0, rpm: 0, bd: null, sun: SUN0, star: SOL, I: 2.4, glare: 0, sol: ASTERN, acen: AHEAD, a: null, bounce: [0, 0], hemi: 0.5, kind: 'cruise', ctx: 'Flipping end for end',
     cam: [[-330, 60, -60], [0, 0, -60]], trip: [0.96, 'About 4.2 light-years out'],
-    solTip: ['The Sun · Solar System', 'Home, more than 4 light-years astern.'], acenTip: ['Alpha Centauri system', 'Close now. Nerys orbits star B.'],
+    solTip: ['The Sun · Solar System', 'Home, more than 4 light-years astern.'], acenTip: ['Alpha Centauri system', 'Close now. Neris orbits star B.'],
     text: 'Before braking, the habitat spins down and the attitude thrusters swing the whole 3.3 km ship end for end, so its drives point at Alpha Centauri.' },
   { id: 'arrive', name: 'Arrival burn', year: '2795', thrust: 1, rpm: 0, bd: null, sun: dirTo(0.62, 0.05, -0.78), star: ACB, I: 3.0, glare: 4200, sol: dirTo(-0.62, -0.05, 0.78), acen: null, a: dirTo(0.5, -0.05, -0.86), bounce: [0, 0], hemi: 0.8, kind: 'burn', ctx: '−13,600 km/s over 16 days',
     cam: [[-262, 96, 182], [0, 0, -58]], trip: [0.995, 'Braking into the Alpha Centauri system'],
     solTip: ['The Sun · Solar System', 'Home, 4.4 light-years away: now just a bright star.'],
     text: 'Flipped end for end, the drives fire toward Alpha Centauri B for 16 days to shed 14,000 km/s. The exhaust now leads the ship and clears dust from its path.' },
-  { id: 'orbit', name: 'Orbit of Nerys', year: '2795', thrust: 0, rpm: 2, bd: 'nerys', sun: dirTo(-0.81, 0.45, -0.4), star: ACB, I: 3.0, glare: 4200, sol: dirTo(-0.5, 0.15, 0.85), acen: null, a: dirTo(0.72, 0.1, -0.69), bounce: [0x7fc0b8, 0.4], hemi: 0.55, kind: 'cruise', ctx: 'Orbiting Nerys',
+  { id: 'orbit', name: 'Orbit of Neris', year: '2795', thrust: 0, rpm: 2, bd: 'nerys', sun: dirTo(-0.81, 0.45, -0.4), star: ACB, I: 3.0, glare: 4200, sol: dirTo(-0.5, 0.15, 0.85), acen: null, a: dirTo(0.72, 0.1, -0.69), bounce: [0x7fc0b8, 0.4], hemi: 0.55, kind: 'cruise', ctx: 'Orbiting Neris',
     cam: [[-250, 115, 195], [0, 0, -50]], trip: [1, '4.37 light-years from home'],
     solTip: ['The Sun · Solar System', 'Home, 4.4 light-years away: now just a bright star.'],
-    text: 'In orbit at last. Clearings scar the forests and lights glow on the night side: the civilization the settlers discover at the end of the film.' },
-  { id: 'land', name: 'Landing', year: 'Film 2?', thrust: 0, rpm: 2, bd: null, sun: dirTo(0.85, 0.14, -0.5), star: ACB, I: 3.0, glare: 1500, sol: null, acen: null, a: null, bounce: [0, 0], hemi: 0.6, kind: 'dock', ctx: 'Surface of Nerys (imagined)',
-    cam: [[-150, 45, 180], [0, 25, 0]], trip: [1, 'On the surface of Nerys'],
-    text: 'Imagined next chapter: a lander rides its heat shield down through Nerys’s air, then fires its engines to settle into a forest clearing. On the far ridge, someone else’s towers catch the light.' }
+    text: 'In orbit at last, over the world the probe pictures warned of: clearings where forest should be and lights on the night side. The civilization the film reveals has never answered the ship’s signals.' },
+  { id: 'land', name: 'Landing', year: 'Part 2?', thrust: 0, rpm: 2, bd: null, sun: dirTo(0.85, 0.14, -0.5), star: ACB, I: 3.0, glare: 1500, sol: null, acen: null, a: null, bounce: [0, 0], hemi: 0.6, kind: 'dock', ctx: 'Surface of Neris (imagined)',
+    cam: [[-150, 45, 180], [0, 25, 0]], trip: [1, 'On the surface of Neris'],
+    text: 'Imagined: Jacopist has announced “What if WE Were Aliens Part 2”, and this guesses at its opening. A lander rides its heat shield down through Neris’s air, then fires its engines to settle into a forest clearing. On the far ridge, someone else’s towers catch the light.' }
 ];
-starA.userData.tip = ['Alpha Centauri A', 'The brighter companion star, billions of kilometres from Nerys.'];
+starA.userData.tip = ['Alpha Centauri A', 'The brighter companion star, billions of kilometres from Neris.'];
 
 /* ================= camera, controls, presets ================= */
 const controls = new T.OrbitControls(camera, renderer.domElement);
@@ -4235,7 +4239,7 @@ const TAGS = [
   { t: 'Construction drones', a: drones[0].g, off: 1.4, k: 'scene', only: ['yard'] },
   { t: 'Open habitat frame', a: V(0, -24.5, 32), k: 'scene', only: ['yard'] },
   { t: 'Empty tank saddles', a: V(0, -9.5, -140), k: 'scene', only: ['yard'] },
-  { t: 'Earth orbital terminal', a: V(-54, 19.5, TZ), k: 'scene', only: ['board'] },
+  { t: 'Passenger terminal', a: V(-54, 19.5, TZ), k: 'scene', only: ['board'] },
   { t: 'Boarding walkway', a: V(-24, 2.2, TZ), k: 'scene', only: ['board'] },
   { t: 'Passenger shuttle', a: shuttles[0].g, off: 1.6, k: 'scene', only: ['board'] },
   { t: 'Jupiter fuel depot', a: V(-50, 18, -120), k: 'scene', only: ['fuel'] },
@@ -4337,7 +4341,7 @@ function placeStars(P) {
   sunBody.position.copy(sunSprite.position); if (P.glare) sunBody.scale.setScalar(P.glare * 0.16);
   sunBodyMat.uniforms.uCol.value.set(P.star === ACB ? 0xffc690 : 0xffeed2);
   if (P.sol) { solStar.position.copy(P.sol).multiplyScalar(29000); solStar.userData.tip = P.solTip || ['The Sun', 'Home.']; }
-  if (P.acen) { acenStar.position.copy(P.acen).multiplyScalar(29000); acenStar.userData.tip = P.acenTip || ['Alpha Centauri', 'The destination: a double star 4.4 light-years away. Nerys orbits the fainter star, B.']; }
+  if (P.acen) { acenStar.position.copy(P.acen).multiplyScalar(29000); acenStar.userData.tip = P.acenTip || ['Alpha Centauri', 'The destination: a double star 4.4 light-years away. Neris orbits the fainter star, B.']; }
   if (P.a) starA.position.copy(P.a).multiplyScalar(29000);
 }
 function setBuilt(full) {
@@ -4495,7 +4499,7 @@ function drawMini(pid, t) {
     txt('Earth', E[0] + 8, E[1] + 8); txt('Mars', Mr[0] - 6, Mr[1] + 9, null, 'right'); txt('Jupiter', J[0] + 7, J[1] + 9); txt('Sun', cx + 7, cy - 1);
     let sp;
     if (pid === 'yard') sp = Mo;
-    else if (pid === 'board') sp = [E[0] - 4, E[1] - 4];
+    else if (pid === 'board') sp = [J[0] - 6, J[1] - 5];
     else if (pid === 'tow') {
       const f = (t * 0.06) % 1, a0 = pe[0], a1 = pj[0] + 0.0, r0 = pe[1], r1 = pj[1];
       x.strokeStyle = 'rgba(255,106,43,0.35)'; x.setLineDash([3, 3]); x.beginPath();
@@ -4524,7 +4528,7 @@ function drawMini(pid, t) {
     ring(cx, cy, ro); sunGlow(cx, cy, 4.2, '#ffc690'); txt('B', cx + 7, cy - 1);
     sunGlow(W - 14, 16, 2.6, '#fff0c8'); txt('A (far)', W - 20, 16, null, 'right');
     const nx = cx + Math.cos(an) * ro, ny = cy + Math.sin(an) * ro;
-    ring(nx, ny, 9, [2, 2]); dot(nx, ny, 4, '#47b6a8'); txt('Nerys', nx + 11, ny + 9);
+    ring(nx, ny, 9, [2, 2]); dot(nx, ny, 4, '#47b6a8'); txt('Neris', nx + 11, ny + 9);
     if (pid === 'orbit') { const sa = t * 1.4; shipAt(nx + Math.cos(sa) * 9, ny + Math.sin(sa) * 9); }
     else shipAt(nx - 1.5, ny - 2);
   }
